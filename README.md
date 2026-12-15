@@ -28,3 +28,7 @@ Tidak perlu GitHub Actions khusus, database, atau paket AppDeploy berbayar.
 Ubah `index.html` untuk isi dan navigasi, `src/styles.css` untuk tampilan, serta `src/dashboard.js` untuk data dan fungsi interaktif. Untuk uji lokal, jalankan `python -m http.server 8000` di direktori repository dan buka http://localhost:8000.
 
 Dataset di dashboard adalah data yang tersedia pada versi AppDeploy, bukan audit ulang master dataset atau estimasi model. Verifikasi akademik terpisah tetap diperlukan.
+
+## Pengembangan v2
+
+Sepuluh menu, sidebar responsif, ringkasan dinamis, grafik misalignment dan nominal dengan rentang, dokumentasi validasi, kartu fundamental, kronologi deskriptif, publikasi, dan preset simulasi. Palet asli dan 49 observasi dipertahankan. Konstanta BEER diturunkan dari UECM yang dibulatkan. Tidak ada estimasi ulang atau imputasi fundamental. Master Excel, output EViews lengkap, interval ketidakpastian, dan dokumen publikasi belum tersedia; jangan mengisi dengan data rekaan. Checklist pengujian ada di tests/tests.json.

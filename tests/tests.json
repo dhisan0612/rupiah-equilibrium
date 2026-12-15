@@ -1,93 +1,55 @@
 [
   {
-    "name": "Navigasi lima tab dan ringkasan penelitian",
+    "name": "Navigasi 10 menu dan ringkasan",
     "sanity": true,
     "viewport": "desktop",
-    "covers": [
-      "navigasi lima tab",
-      "abstrak penelitian",
-      "identitas penyusun DhikaS",
-      "snapshot 2026Q3",
-      "penghapusan frasa yang diminta pada home dan footer"
-    ],
-    "description": "Memastikan dashboard membuka ringkasan, berpindah ke setiap bagian utama, dan tidak menampilkan frasa yang diminta untuk dihapus.",
     "steps": [
-      "Buka halaman utama",
-      "Pastikan abstrak dan identitas DhikaS terlihat",
-      "Pastikan frasa tentang dinamika jangka pendek, ketidakpastian master dataset, Bukan sinyal transaksi, dan bukan rekomendasi investasi tidak tampil",
-      "Klik Landasan Teori, Metodologi, Hasil Penelitian, lalu Simulasi"
+      "Buka Home",
+      "Klik seluruh 10 menu",
+      "Periksa tiga submenu Publikasi"
     ],
-    "expected": "Kelima tab dapat dibuka satu per satu, konten aktif sesuai label menu, dan seluruh frasa yang diminta dihapus tidak lagi tampil."
+    "expected": "Semua halaman dapat dibuka; snapshot dan abstrak asli tetap tersedia."
   },
   {
-    "name": "Eksplorasi hasil historis dan pemilihan periode",
+    "name": "Analisis misalignment dan ekspor",
     "viewport": "desktop",
-    "covers": [
-      "grafik RER dan BEER",
-      "pemilihan periode",
-      "filter tabel",
-      "status misalignment"
-    ],
-    "description": "Memastikan pemilihan titik grafik dan filter tabel memperbarui detail valuasi.",
     "steps": [
-      "Buka tab Hasil Penelitian",
-      "Pilih periode 2026Q3 dari pemilih periode",
-      "Cari 2026Q3 pada tabel",
-      "Pilih filter status Undervalue"
+      "Buka Analisis Misalignment",
+      "Pilih rentang 2025Q3–2026Q3",
+      "Klik batang 2026Q3",
+      "Filter tabel dan unduh CSV"
     ],
-    "expected": "Detail 2026Q3 menampilkan misalignment sekitar +3,5837% dan tabel menampilkan periode yang sesuai filter."
+    "expected": "5 observasi undervalue dalam rentang, +3,5837% pada 2026Q3; CSV berisi 49 observasi."
   },
   {
-    "name": "Ekspor dataset historis",
+    "name": "Rentang satu triwulan dan pencarian kosong",
     "viewport": "desktop",
-    "covers": [
-      "ekspor CSV 49 observasi",
-      "kolom nilai RER BEER dan selisih"
-    ],
-    "description": "Memastikan tombol unduh menghasilkan file CSV dengan seluruh periode dan variabel valuasi.",
     "steps": [
-      "Buka tab Hasil Penelitian",
-      "Klik Unduh CSV",
-      "Periksa file yang mulai diunduh"
+      "Pilih awal dan akhir 2026Q3",
+      "Cari periode tidak tersedia"
     ],
-    "expected": "File dataset_RER_BEER_2014Q3_2026Q3.csv terunduh dan berisi 49 baris observasi."
+    "expected": "Grafik tetap valid dan tabel menampilkan pesan tidak ada periode."
   },
   {
-    "name": "Simulasi fundamental dan reset pada perangkat mobile",
+    "name": "Simulasi dan reset mobile",
     "viewport": "mobile",
-    "covers": [
-      "slider fundamental",
-      "input numerik",
-      "perhitungan skenario BEER",
-      "reset simulasi",
-      "tampilan mobile"
-    ],
-    "description": "Memastikan perubahan asumsi memperbarui hasil skenario dan reset mengembalikan baseline.",
     "steps": [
-      "Buka tab Simulasi",
-      "Ubah slider VIX menjadi +20",
-      "Pastikan BEER dan misalignment berubah",
-      "Klik Reset"
+      "Buka Simulasi",
+      "Pilih skenario VIX +30%",
+      "Ubah slider",
+      "Reset"
     ],
-    "expected": "Hasil skenario berubah setelah slider digeser dan kembali ke baseline setelah Reset."
+    "expected": "Kurs skenario berubah dan reset kembali ke baseline; navigasi dapat digulir."
   },
   {
-    "name": "Definisi valuasi dan persamaan model",
+    "name": "Validasi akademik dan data",
     "viewport": "desktop",
-    "covers": [
-      "definisi undervalue dan overvalue berbasis IMF dan BIS",
-      "konvensi arah misalignment penelitian",
-      "persamaan BEER jangka panjang",
-      "persamaan UECM",
-      "rumus misalignment dan kurs BEER"
-    ],
-    "description": "Memastikan definisi valuasi dengan rujukan resmi dan persamaan hasil estimasi tersedia pada tab yang tepat.",
     "steps": [
-      "Buka tab Metodologi",
-      "Pastikan definisi undervalue dan overvalue serta tautan IMF dan BIS terlihat",
-      "Buka tab Hasil Penelitian",
-      "Periksa persamaan BEER, UECM, misalignment, dan konversi kurs BEER"
+      "Buka Hasil Penelitian",
+      "Periksa konstanta 14,101151",
+      "Buka Validasi Model dan Fundamental Ekonomi",
+      "Buka Publikasi > Data dan Referensi"
     ],
-    "expected": "Definisi dan sumber resmi tampil di Metodologi, sedangkan empat persamaan estimasi tampil di Hasil Penelitian."
+    "expected": "Data yang belum tersedia ditandai; tidak ada grafik fundamental fiktif; unduh CSV tersedia."
   }
 ]
