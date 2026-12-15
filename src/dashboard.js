@@ -102,14 +102,14 @@ function drawChart() {
   [0,8,16,24,32,40,48].forEach(i=>{
     markup += '<text class="axis-label" x="'+x(i)+'" y="'+(H-10)+'" text-anchor="middle">'+rows[i].period.slice(0,4)+'</text>';
   });
-  [['rer','#d49a42'],['beer','#64b6a8']].forEach(([key,color])=>{
+  [['rer','var(--rer)'],['beer','var(--beer)']].forEach(([key,color])=>{
     markup += '<polyline fill="none" stroke="'+color+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="'+rows.map((d,i)=>x(i)+','+y(d[key])).join(' ')+'"/>';
   });
   const idx=rows.findIndex(d=>d.period===selected);
   markup += '<line class="focusline" x1="'+x(idx)+'" x2="'+x(idx)+'" y1="'+T+'" y2="'+(H-B)+'"/>';
   rows.forEach((d,i)=>{
-    markup += '<circle class="chart-point" data-period="'+d.period+'" cx="'+x(i)+'" cy="'+y(d.rer)+'" r="'+(i===idx?6:3.1)+'" fill="#d49a42"><title>'+d.period+' · RER '+fmt(d.rer,4)+'</title></circle>';
-    markup += '<circle class="chart-point" data-period="'+d.period+'" cx="'+x(i)+'" cy="'+y(d.beer)+'" r="'+(i===idx?6:3.1)+'" fill="#64b6a8"><title>'+d.period+' · BEER '+fmt(d.beer,4)+'</title></circle>';
+    markup += '<circle class="chart-point" data-period="'+d.period+'" cx="'+x(i)+'" cy="'+y(d.rer)+'" r="'+(i===idx?6:3.1)+'" fill="var(--rer)"><title>'+d.period+' · RER '+fmt(d.rer,4)+'</title></circle>';
+    markup += '<circle class="chart-point" data-period="'+d.period+'" cx="'+x(i)+'" cy="'+y(d.beer)+'" r="'+(i===idx?6:3.1)+'" fill="var(--beer)"><title>'+d.period+' · BEER '+fmt(d.beer,4)+'</title></circle>';
   });
   svg.innerHTML=markup;
   svg.querySelectorAll('[data-period]').forEach(point=>point.addEventListener('click',()=>selectPeriod(point.dataset.period)));
