@@ -45,7 +45,6 @@ h1, h2, h3, h4, .kicker, .tab, .snapshot-value, .stat-strip strong,
 }
 @media (max-width: 480px) {
   .axis-label { font-size: 27px; }
-  .axis-label[text-anchor="end"] { transform: translateX(13px); }
   .chart-card polyline { stroke-width: 4; }
   .chart-legend { gap: 12px; flex-wrap: wrap; }
 }

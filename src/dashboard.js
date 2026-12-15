@@ -91,7 +91,7 @@ activateTab(['home','theory','method','results','simulation'].includes(initialTa
 
 function drawChart() {
   const svg = $('historyChart');
-  const W=820,H=300,L=48,R=18,T=18,B=38;
+  const W=820,H=300,L=68,R=18,T=18,B=38;
   const min=95,max=150;
   const x=i=>L+i*(W-L-R)/(rows.length-1);
   const y=v=>T+(max-v)*(H-T-B)/(max-min);
