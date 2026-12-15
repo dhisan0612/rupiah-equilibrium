@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102d2a" />
+  <meta name="description" content="Dashboard interaktif penelitian nilai tukar Rupiah, Extended BEER-ARDL dengan fundamental risiko global VIX." />
+  <title>Rupiah Equilibrium | Extended BEER-ARDL</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="topline"><span class="brandmark">RE</span><span>KAJIAN NILAI TUKAR RUPIAH</span><span class="topline-rule"></span><span class="edition">EXTENDED BEER · VIX</span></div>
+      <div class="hero-content">
+        <div>
+          <p class="kicker">INDONESIA / UNITED STATES · IDR/USD</p>
+          <h1>Rupiah<br><em>Equilibrium</em></h1>
+          <p class="hero-copy">Membaca nilai tukar keseimbangan melalui fundamental ekonomi Indonesia.</p>
+          <div class="hero-meta"><span>2014Q3 — 2026Q3</span><span>49 observasi triwulanan</span><span>Disusun oleh <b>DhikaS</b></span></div>
+        </div>
+        <div class="hero-aside">
+          <div class="orbit"><span>Rp</span><i></i><b></b></div>
+          <p>RESEARCH<br>BRIEF / 2026</p>
+        </div>
+      </div>
+      <div class="hero-foot"><span>EXTENDED BEHAVIORAL EQUILIBRIUM EXCHANGE RATE</span><span>01 — 05</span></div>
+    </header>
+
+    <nav class="tabs" aria-label="Menu utama">
+      <button class="tab active" data-tab="home"><span>01</span>Home</button>
+      <button class="tab" data-tab="theory"><span>02</span>Landasan Teori</button>
+      <button class="tab" data-tab="method"><span>03</span>Metodologi</button>
+      <button class="tab" data-tab="results"><span>04</span>Hasil Penelitian</button>
+      <button class="tab" data-tab="simulation"><span>05</span>Simulasi</button>
+    </nav>
+
+    <main>
+      <section id="home" class="page active">
+        <div class="section-head"><div><p class="kicker">01 / EXECUTIVE SUMMARY</p><h2>Ringkasan penelitian</h2></div><span class="section-index">01</span></div>
+        <div class="home-grid">
+          <article class="abstract-card">
+            <p class="kicker">ABSTRAK</p>
+            <h3>Nilai Tukar Keseimbangan Rupiah dan <em>Misalignment</em> Terhadap USD: Pendekatan <em>Behavioural Equilibrium Exchange Rate</em> (BEER) dengan Model ARDL</h3>
+            <p>Penelitian ini mengestimasi nilai tukar riil keseimbangan Rupiah terhadap dolar Amerika Serikat dengan pendekatan Behavioral Equilibrium Exchange Rate (BEER) dalam kerangka Autoregressive Distributed Lag (ARDL). Analisis menggunakan data triwulanan 2014Q3–2026Q3 dan memperluas spesifikasi fundamental dengan indeks volatilitas pasar global (VIX) untuk menangkap dimensi risiko eksternal.</p>
+            <p>Fundamental yang dianalisis meliputi posisi investasi internasional neto relatif (NIIPREL), terms of trade relatif (RTOT), harga relatif tradable dan non-tradable (TNT), diferensial suku bunga riil (RIRD), serta risiko global (VIX). Pemilihan lag menggunakan Akaike Information Criterion (AIC), dengan spesifikasi deterministik Case III.</p>
+            <p>Hasil estimasi EViews memilih ARDL(2,1,0,0,1,0). Bounds Test menghasilkan F-statistic 5,2418, yang melampaui batas atas I(1) pada taraf 5%. Koefisien VIX jangka panjang bertanda positif, tetapi signifikansinya masih lemah pada taraf 10%. Diagnostik yang telah dibagikan tidak menunjukkan bukti kuat autokorelasi, heteroskedastisitas, maupun ketidaknormalan residual. Estimasi titik untuk 2026Q3 menunjukkan Rupiah lebih lemah daripada nilai keseimbangan BEER.</p>
+            <div class="abstract-tags"><span>BEER</span><span>ARDL</span><span>VIX</span><span>Misalignment</span></div>
+          </article>
+          <aside class="snapshot">
+            <p class="kicker">LATEST SNAPSHOT · 2026Q3</p>
+            <div class="snapshot-value"><small>Estimasi kurs aktual</small><strong>Rp17.866,67</strong><span>per USD</span></div>
+            <div class="snapshot-line"><span>Kurs keseimbangan BEER</span><b>Rp17.248,53</b></div>
+            <div class="snapshot-line"><span>Selisih estimasi</span><b>Rp618,14</b></div>
+            <div class="snapshot-line"><span>Misalignment</span><b class="positive">+3,5837%</b></div>
+            <div class="status-pill">Undervalue · estimasi titik</div>
+            <p class="micro">Status menunjukkan posisi kurs aktual relatif terhadap estimasi titik BEER.</p>
+          </aside>
+        </div>
+        <div class="stat-strip">
+          <div><span>PERIODE</span><strong>12 tahun</strong><small>2014Q3–2026Q3</small></div>
+          <div><span>OBSERVASI</span><strong>49</strong><small>Data triwulanan</small></div>
+          <div><span>MODEL TERPILIH</span><strong>2,1,0,0,1,0</strong><small>ARDL · AIC · Case III</small></div>
+          <div><span>FUNDAMENTAL</span><strong>5 + VIX</strong><small>Risiko global diperhitungkan</small></div>
+        </div>
+        <div class="section-head subhead"><div><p class="kicker">RESEARCH QUESTION</p><h2>Apakah Nilai Tukar Rupiah Terhadap USD: Undervalue atau Overvalue?</h2></div></div>
+        <div class="three-cards">
+          <article><span class="card-no">A</span><h3>Nilai keseimbangan</h3><p>Bagaimana fundamental domestik dan eksternal membentuk nilai tukar riil keseimbangan Rupiah?</p></article>
+          <article><span class="card-no">B</span><h3>Risiko global</h3><p>Apakah ketidakpastian pasar global yang diproksikan oleh VIX berkaitan dengan dinamika nilai tukar Rupiah?</p></article>
+          <article><span class="card-no">C</span><h3>Misalignment</h3><p>Seberapa jauh kurs aktual menyimpang dari estimasi BEER pada setiap triwulan?</p></article>
+        </div>
+      </section>
+
+      <section id="theory" class="page" hidden>
+        <div class="section-head"><div><p class="kicker">02 / CONCEPTUAL FRAMEWORK</p><h2>Landasan teori</h2><p class="lead">Kerangka konseptual yang menghubungkan nilai tukar riil dengan fundamental jangka panjang.</p></div><span class="section-index">02</span></div>
+        <article class="theory-intro"><p class="kicker">KERANGKA UTAMA</p><h3>Behavioral Equilibrium Exchange Rate (BEER)</h3><p>Pendekatan BEER menjelaskan nilai tukar riil melalui hubungan empiris antara kurs dan variabel fundamental. Nilai keseimbangan diestimasi dari hubungan jangka panjang, kemudian dibandingkan dengan nilai aktual untuk menghitung misalignment. BEER merupakan estimasi berbasis model, bukan nilai fundamental yang dapat diamati secara langsung.</p><div class="formula">ln(RER<sub>t</sub>) = α + β₁NIIPREL<sub>t</sub> + β₂ln(RTOT<sub>t</sub>) + β₃ln(TNT<sub>t</sub>) + β₄RIRD<sub>t</sub> + β₅ln(VIX<sub>t</sub>) + ε<sub>t</sub></div></article>
+        <div class="theory-list">
+          <article><span class="theory-no">01</span><div><h3>Purchasing Power Parity (PPP)</h3><p>PPP menjadi landasan pengukuran nilai tukar riil melalui perbandingan kurs nominal dan tingkat harga antarnegara. Dalam penelitian ini, RER dibentuk dari JISDOR dan indeks harga Indonesia serta Amerika Serikat.</p><small>Peran empiris: membentuk variabel dependen RER.</small></div></article>
+          <article><span class="theory-no">02</span><div><h3>Transfer effect dan Net International Investment Position</h3><p>Posisi aset dan kewajiban eksternal dapat memengaruhi kekayaan nasional, arus pendapatan lintas negara, dan keseimbangan eksternal. NIIP relatif digunakan untuk menangkap posisi investasi internasional Indonesia dibandingkan Amerika Serikat.</p><small>Variabel: NIIPREL.</small></div></article>
+          <article><span class="theory-no">03</span><div><h3>Terms of Trade Effect</h3><p>Perubahan harga ekspor relatif terhadap harga impor memengaruhi daya beli pendapatan ekspor dan keseimbangan eksternal. Perbaikan terms of trade dapat mengubah permintaan terhadap mata uang domestik melalui pendapatan dan perdagangan.</p><small>Variabel: LN_RTOT.</small></div></article>
+          <article><span class="theory-no">04</span><div><h3>Balassa–Samuelson Effect</h3><p>Perbedaan produktivitas sektor tradable dan non-tradable dapat mendorong perubahan harga relatif domestik. TNT digunakan sebagai proksi harga relatif untuk menangkap kanal produktivitas dan struktur harga.</p><small>Variabel: LN_TNT.</small></div></article>
+          <article><span class="theory-no">05</span><div><h3>Real Interest Rate Differential</h3><p>Perbedaan suku bunga riil antarnegara dapat memengaruhi keputusan portofolio dan arus modal. Dampaknya terhadap kurs bergantung pada ekspektasi, premi risiko, dan kredibilitas kebijakan.</p><small>Variabel: RIRD.</small></div></article>
+          <article><span class="theory-no">06</span><div><h3>Global Risk Aversion dan VIX</h3><p>VIX merefleksikan ekspektasi volatilitas pasar saham Amerika Serikat dan sering digunakan sebagai proksi ketidakpastian atau sentimen risiko global. Kenaikan VIX dapat berkaitan dengan perubahan preferensi risiko investor dan arus modal lintas negara.</p><small>Variabel: LN_VIX · rata-rata VIX triwulanan yang ditransformasikan ke logaritma natural.</small></div></article>
+        </div>
+        <div class="section-head subhead"><div><p class="kicker">PRIOR RESEARCH / EMPIRICAL STUDIES</p><h2>Penelitian terdahulu</h2><p class="lead">Empat studi empiris yang menjadi pembanding dalam pemilihan variabel, pendekatan BEER, dan pengujian risiko global.</p></div></div>
+        <div class="literature">
+          <article>
+            <span class="lit-year">2013/14</span>
+            <div>
+              <h3>Zhang dan Chen · <em>A New Assessment of the Chinese RMB Exchange Rate</em></h3>
+              <p>Zhang dan Chen (2013) mengestimasi nilai tukar riil renminbi terhadap dolar AS pada 1980–2012 dengan data panel 19 negara. Mereka membandingkan ratio model, Penn effect, dan BEER menggunakan nilai tukar riil, PDB per kapita relatif, serta net foreign assets. Estimasi memakai two-way fixed effects dan panel Dynamic OLS sebagai pemeriksaan tambahan. BEER menghasilkan RMSE dan MAE lebih rendah; naskah 2013 memperkirakan overvaluation renminbi sekitar 10–20% pada 2011–2012. Kesamaannya dengan penelitian ini ialah BEER bilateral terhadap dolar AS, indikator aset eksternal, dan pengukuran misalignment. Perbedaannya, studi tersebut memakai panel tahunan dan fixed effects, sedangkan penelitian ini memakai data triwulanan Indonesia dengan ARDL serta NIIPREL, RTOT, TNT, RIRD, dan VIX. Naskah yang dirujuk terbit sebagai MPRA Working Paper pada 2013 dan memiliki versi jurnal pada 2014.</p>
+            </div>
+          </article>
+          <article>
+            <span class="lit-year">2020</span>
+            <div>
+              <h3>Heriqbaldi, Widodo, dan Ekowati · <em>Real Exchange Rate Misalignment and Currency Crises</em></h3>
+              <p>Heriqbaldi, Widodo, dan Ekowati (2020) meneliti hubungan misalignment Rupiah terhadap dolar AS dengan krisis mata uang menggunakan data triwulanan 1980Q1–2012Q4 dari IMF dan BPS. Variabelnya mencakup nilai tukar riil, net foreign assets terhadap PDB, dan produktivitas tenaga kerja relatif. Metode yang digunakan ialah Johansen Cointegration Test, VECM, dan Markov-switching autoregressive. Hasilnya menunjukkan bahwa net foreign assets dan produktivitas relatif signifikan dalam hubungan jangka panjang, serta 10 dari 17 episode krisis didahului misalignment yang relatif tinggi. Persamaannya dengan penelitian ini ialah objek Rupiah/USD, frekuensi triwulanan, BEER, dan pengukuran misalignment. Penelitian ini memperluas posisi eksternal melalui NIIPREL, menambahkan RTOT, TNT, RIRD, dan VIX, serta menggunakan ARDL dan bootstrap cointegration. Berbeda dari studi tersebut, penelitian ini tidak memakai Markov-switching untuk mengidentifikasi episode krisis.</p>
+            </div>
+          </article>
+          <article>
+            <span class="lit-year">2023</span>
+            <div>
+              <h3>Prabheesh, Prakash, dan Vuniivi · <em>Assessment of Fiji’s Exchange Rate</em></h3>
+              <p>Prabheesh, Prakash, dan Vuniivi (2023) mengestimasi BEER dolar Fiji terhadap dolar AS dan dolar Australia dengan data bulanan Maret 2011–September 2022. Variabelnya meliputi diferensial produktivitas, diferensial suku bunga riil, net foreign assets, jumlah uang beredar, dan terms of trade. Peneliti menggunakan pendekatan kointegrasi berbasis sistem untuk mengidentifikasi hubungan jangka panjang dan memisahkan komponen siklis fundamental. Produktivitas dan suku bunga riil berperan pada kedua pasangan mata uang; jumlah uang beredar lebih relevan untuk Fiji/USD, sedangkan terms of trade dan net foreign assets lebih berperan untuk Fiji/AUD. Pada September 2022, dolar Fiji diperkirakan undervalued 22,7% terhadap dolar AS dan 19,0% terhadap dolar Australia. Kesamaannya ialah BEER bilateral dan penggunaan fundamental eksternal, terms of trade, produktivitas, serta diferensial suku bunga riil. Perbedaannya terletak pada negara, frekuensi, rezim kurs, teknik estimasi, penggunaan current BEER, dan penambahan VIX dalam penelitian ini.</p>
+            </div>
+          </article>
+          <article>
+            <span class="lit-year">2024</span>
+            <div>
+              <h3>Pastucha · <em>The Real Equilibrium Exchange Rate of the Czech Koruna: The BEER Approach</em></h3>
+              <p>Pastucha (2024) mengestimasi nilai tukar riil keseimbangan koruna Ceko terhadap euro dengan data triwulanan 1999Q1–2022Q2. Variabelnya meliputi nilai tukar riil, diferensial produktivitas, terms of trade, suku bunga riil, VIX, dan pembentukan modal tetap bruto relatif terhadap PDB. Metode yang digunakan ialah Johansen Cointegration Test dan VECM, dengan ADF serta Phillips–Perron untuk menguji orde integrasi. VIX ditemukan I(0), sehingga ditempatkan sebagai variabel eksogen di luar vektor kointegrasi. Kenaikan VIX berkaitan dengan depresiasi riil koruna, sedangkan kenaikan diferensial produktivitas dan terms of trade berkaitan dengan apresiasi. Kesamaannya dengan penelitian ini ialah BEER bilateral, data triwulanan, dan penggunaan terms of trade, suku bunga riil, serta VIX. Perbedaannya ialah penelitian ini memakai ARDL yang mengakomodasi kombinasi I(0) dan I(1), memasukkan NIIPREL dan TNT, serta mengkaji Rupiah/USD. Studi Pastucha menjadi rujukan empiris utama untuk memasukkan risiko global ke dalam Extended BEER.</p>
+            </div>
+          </article>
+        </div>
+        <p class="disclaimer">Catatan: ringkasan disusun berdasarkan uraian empat artikel yang diberikan untuk pembaruan dashboard.</p>
+      </section>
+
+      <section id="method" class="page" hidden>
+        <div class="section-head"><div><p class="kicker">03 / RESEARCH DESIGN</p><h2>Metodologi penelitian</h2><p class="lead">Data triwulanan, konstruksi variabel, dan prosedur estimasi ARDL.</p></div><span class="section-index">03</span></div>
+        <div class="method-banner"><div><span>PERIODE OBSERVASI</span><strong>2014Q3 — 2026Q3</strong></div><div><span>FREKUENSI</span><strong>Triwulanan</strong></div><div><span>SAMPEL ESTIMASI</span><strong>47 observasi</strong></div><div><span>MODEL TERPILIH</span><strong>ARDL(2,1,0,0,1,0)</strong></div></div>
+        <article class="spaced"><h3>Definisi operasional dan sumber data</h3><div class="table-wrap"><table><thead><tr><th>Variabel</th><th>Definisi / konstruksi</th><th>Sumber utama</th><th>Portal</th></tr></thead><tbody>
+          <tr><td><b>RER</b></td><td>Kurs nominal JISDOR disesuaikan dengan CPI Indonesia dan CPI Amerika Serikat; indeks dasar 2014Q3 = 100.</td><td>Bank Indonesia, BPS, BLS</td><td><a href="https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx" target="_blank">BI JISDOR ↗</a> · <a href="https://www.bps.go.id/" target="_blank">BPS ↗</a> · <a href="https://www.bls.gov/cpi/" target="_blank">BLS ↗</a></td></tr>
+          <tr><td><b>NIIPREL</b></td><td>Perbedaan posisi investasi internasional neto terhadap PDB Indonesia dan Amerika Serikat.</td><td>BI, BEA, BPS</td><td><a href="https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/default.aspx" target="_blank">BI SEKI ↗</a> · <a href="https://www.bea.gov/data/intl-trade-investment/international-investment-position" target="_blank">BEA ↗</a></td></tr>
+          <tr><td><b>LN_RTOT</b></td><td>Logaritma indeks terms of trade relatif Indonesia terhadap Amerika Serikat.</td><td>BPS, BEA</td><td><a href="https://www.bps.go.id/" target="_blank">BPS ↗</a> · <a href="https://www.bea.gov/" target="_blank">BEA ↗</a></td></tr>
+          <tr><td><b>LN_TNT</b></td><td>Logaritma rasio harga tradable dan non-tradable relatif antarnegara.</td><td>BPS, BLS</td><td><a href="https://www.bps.go.id/" target="_blank">BPS ↗</a> · <a href="https://www.bls.gov/ppi/" target="_blank">BLS PPI ↗</a></td></tr>
+          <tr><td><b>RIRD</b></td><td>Diferensial suku bunga riil Indonesia dan Amerika Serikat.</td><td>BI, Federal Reserve, BPS, BLS</td><td><a href="https://www.bi.go.id/id/statistik/indikator/default.aspx" target="_blank">BI ↗</a> · <a href="https://fred.stlouisfed.org/series/FEDFUNDS" target="_blank">FRED ↗</a></td></tr>
+          <tr><td><b>LN_VIX</b></td><td>Logaritma natural rata-rata VIX harian dalam setiap triwulan.</td><td>Cboe</td><td><a href="https://www.cboe.com/tradable_products/vix/" target="_blank">Cboe VIX ↗</a></td></tr>
+        </tbody></table></div><p class="micro">Tautan mengarah ke portal penyedia. Dataset olahan dan metadata seri harus disimpan bersama kode pengolahan agar hasil dapat direplikasi.</p></article>
+        <div class="two-col spaced">
+          <article><h3>Spesifikasi estimasi</h3><ul class="clean-list"><li>Variabel dependen: LN_RER.</li><li>Regresor: NIIPREL, LN_RTOT, LN_TNT, RIRD, LN_VIX.</li><li>Pemilihan lag: Akaike Information Criterion (AIC).</li><li>Lag dependen maksimum: 2.</li><li>Lag maksimum regressor: 1.</li><li>Deterministik: unrestricted constant, no trend (Case III).</li><li>Sampel estimasi: 2015Q1–2026Q3, 47 observasi.</li></ul></article>
+          <article><h3>Tahapan analisis</h3><ol class="clean-list"><li>Validasi, transformasi, dan penyelarasan data triwulanan.</li><li>Uji akar unit ADF dan KPSS untuk menghindari variabel I(2).</li><li>Pemilihan lag optimal dan estimasi ARDL.</li><li>UECM, Bounds Test, dan interpretasi hubungan jangka panjang.</li><li>Diagnostik residual, stabilitas CUSUM/CUSUMSQ, dan uji spesifikasi.</li><li>Estimasi BEER, misalignment, serta simulasi perubahan fundamental.</li></ol></article>
+        </div>
+        <article class="spaced"><h3>Rumus interpretasi misalignment</h3><div class="formula">Misalignment (%) = 100 × (RER aktual / BEER estimasi − 1)</div><p>Nilai positif menunjukkan RER aktual lebih tinggi daripada BEER. Dengan konvensi indeks penelitian ini, kondisi tersebut diinterpretasikan sebagai Rupiah lebih lemah atau undervalue relatif terhadap estimasi keseimbangan. Nilai negatif menunjukkan overvalue.</p></article>
+        <article class="spaced">
+          <p class="kicker">OFFICIAL VALUATION CONCEPTS</p>
+          <h3>Definisi undervalue dan overvalue</h3>
+          <p>International Monetary Fund (IMF) menilai posisi nilai tukar riil dengan membandingkan REER aktual terhadap tingkat yang konsisten dengan fundamental ekonomi dan kebijakan yang diinginkan. Dalam konvensi REER IMF, gap positif menunjukkan mata uang overvalued, sedangkan gap negatif menunjukkan mata uang undervalued. <a href="https://www.imf.org/-/media/files/publications/esr/2019/english/text.pdf#page=15" target="_blank" rel="noopener noreferrer">IMF, External Sector Report 2019, Box 1.1 ↗</a></p>
+          <div class="two-col spaced">
+            <div>
+              <h3>Undervalue (undervalued)</h3>
+              <p>Mata uang dinilai lebih lemah atau lebih terdepresiasi daripada tingkat keseimbangan yang diperkirakan konsisten dengan fundamental ekonomi. Dalam penelitian ini, kondisi tersebut terjadi ketika indeks RER aktual lebih tinggi daripada indeks BEER.</p>
+            </div>
+            <div>
+              <h3>Overvalue (overvalued)</h3>
+              <p>Mata uang dinilai lebih kuat atau lebih terapresiasi daripada tingkat keseimbangan yang diperkirakan konsisten dengan fundamental ekonomi. Dalam penelitian ini, kondisi tersebut terjadi ketika indeks RER aktual lebih rendah daripada indeks BEER.</p>
+            </div>
+          </div>
+          <p>Bank for International Settlements (BIS) menjelaskan bahwa kenaikan indeks REER menunjukkan apresiasi mata uang. BIS juga menegaskan bahwa posisi indeks di atas atau di bawah 100 hanya menunjukkan perubahan terhadap tahun dasar, bukan bukti undervaluation atau overvaluation. <a href="https://data.bis.org/faq" target="_blank" rel="noopener noreferrer">BIS Data Portal, FAQ: Effective exchange rates ↗</a></p>
+          <p class="micro">Catatan konvensi penelitian: seri RER bilateral menggunakan kurs rupiah per dolar AS (IDR/USD), sehingga kenaikan indeks RER merepresentasikan depresiasi riil Rupiah. Karena itu, tanda misalignment pada penelitian ini berlawanan dengan konvensi indeks REER BIS/IMF: misalignment positif berarti Rupiah undervalue, sedangkan misalignment negatif berarti Rupiah overvalue. Penilaian dilakukan dengan membandingkan RER terhadap BEER, bukan dengan membandingkan indeks terhadap angka dasar 100.</p>
+        </article>
+      </section>
+
+      <section id="results" class="page" hidden>
+        <div class="section-head"><div><p class="kicker">04 / EMPIRICAL FINDINGS</p><h2>Hasil penelitian</h2><p class="lead">Koefisien, pengujian hubungan jangka panjang, diagnostik, dan valuasi historis.</p></div><span class="section-index">04</span></div>
+        <div class="result-callout"><div><p class="kicker">MODEL TERPILIH · EVIEWS</p><h3>ARDL(2,1,0,0,1,0)</h3><p>AIC · Case III · 47 observasi efektif</p></div><div class="result-callout-right"><span>ECT / speed of adjustment</span><strong>−0,568972</strong><small>sekitar 56,90% penyesuaian per triwulan, jika hubungan level valid</small></div></div>
+        <div class="section-head subhead"><div><p class="kicker">LONG-RUN COEFFICIENTS</p><h2>Arah dan signifikansi fundamental</h2></div></div>
+        <div class="table-wrap"><table class="coef-table"><thead><tr><th>Variabel</th><th>Koefisien jangka panjang</th><th>p-value</th><th>Arah</th><th>Interpretasi ringkas</th></tr></thead><tbody>
+          <tr><td>NIIPREL</td><td>+0,002307</td><td>0,0025</td><td><span class="tag positive">Positif</span></td><td>Signifikan 1%; kenaikan NIIP relatif berkaitan dengan kenaikan LN_RER.</td></tr>
+          <tr><td>LN_RTOT</td><td>−0,354207</td><td>0,0429</td><td><span class="tag negative">Negatif</span></td><td>Signifikan 5%; perbaikan RTOT berkaitan dengan penurunan LN_RER.</td></tr>
+          <tr><td>LN_TNT</td><td>−1,705249</td><td>0,0000</td><td><span class="tag negative">Negatif</span></td><td>Signifikan 1%; hubungan negatif kuat dalam spesifikasi estimasi.</td></tr>
+          <tr><td>RIRD</td><td>−0,008180</td><td>0,0391</td><td><span class="tag negative">Negatif</span></td><td>Signifikan 5%; diferensial suku bunga riil memiliki hubungan negatif.</td></tr>
+          <tr><td>LN_VIX</td><td>+0,036913</td><td>0,0992</td><td><span class="tag positive">Positif</span></td><td>Signifikan pada 10%, tidak pada 5%; bukti pengaruh risiko global masih terbatas.</td></tr>
+        </tbody></table></div>
+        <p class="micro">Koefisien dan p-value diambil dari output Cointegrating Coefficients EViews yang dibagikan. Interpretasi arah mengikuti definisi variabel dan konvensi RER penelitian.</p>
+        <article class="spaced">
+          <p class="kicker">ESTIMATED MODEL EQUATIONS</p>
+          <h3>Persamaan definitif hasil estimasi</h3>
+          <h3>1. Persamaan BEER jangka panjang</h3>
+          <div class="formula">ln(BEER<sub>t</sub>) = 0,002307 NIIPREL<sub>t</sub> − 0,354207 ln(RTOT<sub>t</sub>) − 1,705249 ln(TNT<sub>t</sub>) − 0,008180 RIRD<sub>t</sub> + 0,036913 ln(VIX<sub>t</sub>)</div>
+          <p class="micro">Persamaan menggunakan koefisien pada tabel Cointegrating Coefficients EViews. Konstanta tidak dibatasi ke dalam vektor kointegrasi karena model menggunakan unrestricted constant and no trend (Case III).</p>
+          <h3>2. Persamaan UECM jangka pendek</h3>
+          <div class="formula">Δln(RER<sub>t</sub>) = 8,023160 − 0,568972 ln(RER<sub>t−1</sub>) + 0,001312 NIIPREL<sub>t−1</sub> − 0,201534 ln(RTOT<sub>t</sub>) − 0,970239 ln(TNT<sub>t</sub>) − 0,004654 RIRD<sub>t−1</sub> + 0,021003 ln(VIX<sub>t</sub>) + 0,221536 Δln(RER<sub>t−1</sub>) − 0,000380 ΔNIIPREL<sub>t</sub> + 0,002534 ΔRIRD<sub>t</sub> + ε<sub>t</sub></div>
+          <p class="micro">Koefisien penyesuaian level LN_RER(-1) sebesar −0,568972. Artinya, sekitar 56,90% penyimpangan dari hubungan jangka panjang terkoreksi dalam satu triwulan, dengan asumsi hubungan level yang teridentifikasi tetap valid.</p>
+          <h3>3. Persamaan misalignment</h3>
+          <div class="formula">Misalignment<sub>t</sub> (%) = 100 × [(RER<sub>t</sub> / BEER<sub>t</sub>) − 1]</div>
+          <h3>4. Konversi indeks BEER menjadi kurs keseimbangan</h3>
+          <div class="formula">Kurs BEER<sub>t</sub> = JISDOR<sub>t</sub> × (Indeks BEER<sub>t</sub> / Indeks RER<sub>t</sub>)</div>
+          <p class="micro">Koefisien dan bentuk persamaan mengikuti output EViews yang dibagikan. Persamaan ini menyajikan estimasi model, bukan nilai kurs yang dijamin akan tercapai.</p>
+        </article>
+        <div class="two-col spaced">
+          <article><p class="kicker">BOUNDS TEST</p><h3>Hubungan jangka panjang</h3><div class="big-number">5,2418</div><p>F-statistic Bounds Test</p><div class="test-row"><span>Critical I(0), 5%</span><b>2,922</b></div><div class="test-row"><span>Critical I(1), 5%</span><b>4,268</b></div><div class="test-row"><span>t-statistic ECT</span><b>−5,1024</b></div><div class="test-row"><span>Critical t I(1), 5%</span><b>−4,190</b></div><div class="status-pill">Melewati batas atas 5%</div><p class="micro">F-statistic lebih tinggi dari upper bound I(1), dan t-statistic lebih negatif daripada batas kritis I(1) yang ditampilkan. Hasil mendukung adanya hubungan level pada taraf 5%.</p></article>
+          <article><p class="kicker">RESIDUAL DIAGNOSTICS</p><h3>Uji diagnostik EViews</h3><div class="test-row"><span>Breusch–Godfrey LM (lag 2)</span><b>p = 0,6482</b></div><div class="test-row"><span>Breusch–Pagan–Godfrey</span><b>p = 0,5931</b></div><div class="test-row"><span>Jarque–Bera</span><b>p = 0,6140</b></div><div class="test-row"><span>Ramsey RESET UECM</span><b>p = 0,8434</b></div><div class="test-row"><span>CUSUM</span><b>Dalam batas 5%</b></div><div class="test-row"><span>CUSUMSQ</span><b>Dalam batas 5%</b></div><p class="micro">Berdasarkan output yang dibagikan, tidak ada penolakan H₀ pada taraf 5% untuk empat uji pertama. CUSUM dan CUSUMSQ tampak berada dalam batas kritis pada grafik yang diberikan.</p></article>
+        </div>
+        <article class="spaced"><p class="kicker">MULTICOLLINEARITY CHECK</p><h3>VIF pada persamaan UECM</h3><div class="vif-grid"><div><span>NIIPREL(-1)</span><b>12,26</b></div><div><span>LN_RTOT</span><b>7,84</b></div><div><span>LN_TNT</span><b>4,35</b></div><div><span>RIRD(-1)</span><b>3,27</b></div><div><span>LN_VIX</span><b>1,61</b></div></div><p class="micro">NIIPREL(-1) memiliki centered VIF di atas ambang praktis 10. Ini menunjukkan potensi multikolinearitas pada persamaan UECM dan perlu dibahas, bukan diabaikan. VIF bukan uji validitas model secara keseluruhan.</p></article>
+
+        <div class="section-head subhead"><div><p class="kicker">HISTORICAL MISALIGNMENT</p><h2>RER dibandingkan BEER</h2></div></div>
+        <div class="chart-card">
+          <div class="chart-head"><div><h3>Indeks RER dan BEER</h3><p class="micro">Pilih titik pada grafik atau periode pada tabel untuk melihat detail.</p></div><select id="periodSelect" aria-label="Pilih periode"></select></div>
+          <svg id="historyChart" viewBox="0 0 820 300" role="img" aria-label="Grafik perbandingan indeks RER dan BEER"></svg>
+          <div class="chart-legend"><span><i class="line-rer"></i>RER aktual</span><span><i class="line-beer"></i>BEER estimasi</span></div>
+        </div>
+        <div class="selected-detail" id="selectedDetail"></div>
+        <article class="spaced"><div class="table-head"><div><h3>Tabel valuasi triwulanan</h3><p class="micro">2014Q3–2026Q3 · 49 observasi</p></div><button id="downloadCsv" class="button-outline">Unduh CSV ↓</button></div>
+          <div class="filter-row"><input id="searchPeriod" type="search" placeholder="Cari periode, mis. 2024Q3" aria-label="Cari periode"><select id="statusFilter"><option value="all">Semua status</option><option value="under">Undervalue</option><option value="over">Overvalue</option></select></div>
+          <div class="table-wrap history-wrap"><table><thead><tr><th>Periode</th><th>Indeks RER</th><th>Indeks BEER</th><th>Misalignment</th><th>Nilai RER (Rp)</th><th>Nilai BEER (Rp)</th><th>Selisih (Rp)</th><th>Status</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+          <p class="micro">Dataset tampilan mengikuti tabel perbandingan yang telah disusun dalam percakapan. Nilai kurs ditampilkan sebagai estimasi rata-rata triwulanan. Verifikasi akhir tetap perlu dilakukan terhadap master Excel dan rumus pembentukan BEER sebelum publikasi.</p>
+        </article>
+      </section>
+
+      <section id="simulation" class="page" hidden>
+        <div class="section-head"><div><p class="kicker">05 / INTERACTIVE SCENARIO LAB</p><h2>Simulasi fundamental</h2><p class="lead">Ubah asumsi fundamental dan lihat implikasi mekanisnya terhadap estimasi BEER.</p></div><span class="section-index">05</span></div>
+        <div class="sim-warning"><b>Simulasi skenario, bukan ramalan.</b> Kalkulator mengubah nilai BEER secara mekanis dengan koefisien jangka panjang yang diestimasi. Hasil tidak mengestimasi ulang ARDL, tidak membuktikan kausalitas, dan tidak menggantikan interval kepercayaan.</div>
+        <div class="simulation-layout">
+          <article class="controls-card"><div class="table-head"><div><p class="kicker">SCENARIO INPUTS</p><h3>Perubahan fundamental</h3></div><button id="resetSim" class="button-outline">Reset ↺</button></div>
+            <div id="simInputs"></div>
+            <div class="baseline-note">Baseline referensi: 2026Q3. Nilai perubahan adalah asumsi skenario relatif terhadap kondisi dasar, bukan proyeksi data aktual.</div>
+          </article>
+          <div class="sim-output">
+            <div class="output-card"><span>BEER skenario</span><strong id="simBeer">141,0795</strong><small>Indeks · baseline 141,0795</small></div>
+            <div class="output-card"><span>Kurs keseimbangan skenario</span><strong id="simRate">Rp17.248,53</strong><small>Rupiah per USD</small></div>
+            <div class="output-card"><span>Misalignment skenario</span><strong id="simMis">+3,5837%</strong><small id="simStatus">Undervalue berdasarkan estimasi titik</small></div>
+            <div class="output-card dark-output"><span>Perubahan BEER dari baseline</span><strong id="simChange">0,00%</strong><small>Perubahan indeks keseimbangan</small></div>
+          </div>
+        </div>
+        <article class="spaced"><h3>Kontribusi setiap skenario</h3><div id="contributions"></div></article>
+        <article class="spaced"><h3>Asumsi dan persamaan simulasi</h3><div class="formula">Δln(BEER) = β₁ΔNIIPREL + β₂Δln(RTOT) + β₃Δln(TNT) + β₄ΔRIRD + β₅Δln(VIX)</div><p>Koefisien jangka panjang yang digunakan: NIIPREL 0,002307; LN_RTOT −0,354207; LN_TNT −1,705249; RIRD −0,008180; LN_VIX +0,036913. Untuk variabel log, perubahan input diperlakukan sebagai persentase perubahan indeks. Untuk NIIPREL dan RIRD, input dinyatakan dalam poin persentase.</p><p class="micro">Simulasi menahan kurs aktual 2026Q3 tetap pada Rp17.866,67 dan mengubah nilai keseimbangan. Perubahan perilaku kurs aktual, ekspektasi, kebijakan, dan interaksi antarvariabel tidak dimodelkan.</p></article>
+      </section>
+      <footer><div><b>RUPIAH EQUILIBRIUM</b><span>Extended BEER-ARDL · 2014Q3–2026Q3</span></div><div>Disusun oleh <b>DhikaS</b><br><small>Dashboard riset akademik</small></div></footer>
+    </main>
+  </div>
+  <script type="module" src="./src/dashboard.js"></script>
+</body>
+</html>
