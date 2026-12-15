@@ -165,7 +165,6 @@ function downloadValuation(){
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 $('downloadCsv').addEventListener('click',downloadValuation);
-$('downloadPublication').addEventListener('click',downloadValuation);
 
 const inputs=[
   {id:'niip',label:'NIIP relatif',unit:'poin persentase',min:-20,max:20,step:0.5,coef:coefficients.niip,log:false},

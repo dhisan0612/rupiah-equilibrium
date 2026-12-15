@@ -48,8 +48,9 @@
       "Buka Hasil Penelitian",
       "Periksa konstanta 14,101151",
       "Buka Validasi Model dan Fundamental Ekonomi",
-      "Buka Publikasi > Data dan Referensi"
+      "Buka Publikasi > Data dan Referensi",
+      "Periksa Kesimpulan, Rekomendasi Kebijakan, dan Simulasi untuk memastikan teks yang diminta telah dihapus"
     ],
-    "expected": "Data yang belum tersedia ditandai; tidak ada grafik fundamental fiktif; unduh CSV tersedia."
+    "expected": "Konstanta BEER, Bounds Test, diagnostik, kartu fundamental, dan referensi metodologis tersedia. Bagian Keterbatasan, Data dan dokumentasi, MULTICOLLINEARITY CHECK, serta Status dokumentasi pengujian tidak ditampilkan. Unduh CSV tetap tersedia pada Analisis Misalignment."
   }
 ]
